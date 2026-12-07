@@ -6,11 +6,11 @@ from matplotlib.animation import FuncAnimation
 from functools import partial
 
 """
-TO BDE COMPLETED!
+TO BE COMPLETED!
 
 Field-Golubitsky symmetric attractors
 https://paulbourke.net/fractals/symmetryinchaos/
-profconradi.com
+https://profconradi.com
 
 modified:
      f(z) = z (a_0 + a_1 z z* + a_2 Re[z^n] + a_3 |z| Re[(z/|z|)^(n*p) ] ) + a_4 z*^(n-1)
