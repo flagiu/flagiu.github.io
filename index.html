@@ -234,149 +234,22 @@
         </div>
 
         <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-webapp">Web Apps</li>
-              <li data-filter=".filter-ipynbinteract">Interactive Notebooks</li>
-              <!--<li data-filter=".filter-external">External links</li>-->
-            </ul>
+          <div class="websites-filter">
+            <label for="categoryFilter">Category:</label>
+            <select id="categoryFilter">
+              <option value="">All</option>
+            </select>
           </div>
+          <div class="button">
+            <button type="button" id="shuffleButton">Shuffle</button>
+          </div>
+          <div class="websites-count" id="itemCount"></div>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
+        <div id="itemsContainer" class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
           
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>2D Ising ferromagnet</p>
-              <img src="assets/img/portfolio/ising2d.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/ising2d.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 1"><i class="bx bx-plus"></i></a>
-                <a href="webapps/ising2d/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>2D Potts model</p>
-              <img src="assets/img/portfolio/potts2d.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/potts2d.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 2"><i class="bx bx-plus"></i></a>
-                <a href="webapps/potts2d/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>Rock-Paper-Scissors reaction</p>
-              <img src="assets/img/portfolio/rps.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/rps.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 3"><i class="bx bx-plus"></i></a>
-                <a href="webapps/rockpaperscissors/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>2D Mandelbrot set</p>
-              <img src="assets/img/portfolio/mandelbrot.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/mandelbrot.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 4"><i class="bx bx-plus"></i></a>
-                <a href="webapps/mandelbrot/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
-            <div class="portfolio-wrap">
-	            <p>Barnsley Fern fractal pattern</p>
-              <img src="assets/img/portfolio/barnsley-fern.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/barnsley-fern.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 5"><i class="bx bx-plus"></i></a>
-                <a href="webapps/barnsley-fern/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
-            <div class="portfolio-wrap">
-	            <p>De Rham curves</p>
-              <img src="assets/img/portfolio/derham.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/derham.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 6"><i class="bx bx-plus"></i></a>
-                <a href="webapps/derham/derham.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
-            <div class="portfolio-wrap">
-	            <p>Pythagoras Tree</p>
-              <img src="assets/img/portfolio/pythagoras-tree.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/pythagoras-tree.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 7"><i class="bx bx-plus"></i></a>
-                <a href="webapps/pythagoras-tree/pythagoras-tree.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>Molecular Dynamics</p>
-              <img src="assets/img/portfolio/md.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/md.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 8"><i class="bx bx-plus"></i></a>
-                <a href="webapps/md/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-              <p>Stochastic Harmonic Oscillator</p>
-              <img src="assets/img/portfolio/sho.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/sho.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 9"><i class="bx bx-plus"></i></a>
-                <a href="webapps/sho/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-              <p>Lattice Gas Cellular Automaton</p>
-              <img src="assets/img/portfolio/lgca.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/lgca.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 10"><i class="bx bx-plus"></i></a>
-                <a href="webapps/lgca/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>2D Random Ising</p>
-              <img src="assets/img/portfolio/ising2drandom.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/ising2drandom.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 11"><i class="bx bx-plus"></i></a>
-                <a href="webapps/ising2drandom/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-            <div class="portfolio-wrap">
-	            <p>Why are there 12 notes?</p>
-              <img src="assets/img/portfolio/notes12.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/notes12.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 12"><i class="bx bx-plus"></i></a>
-                <a href="webapps/notes12/index.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
+          <!-- Dynamic page through JS script -->
+          <script src="./list_webapps.js"></script>
 
         </div><!-- End row portfolio-container-->
 
@@ -386,7 +259,7 @@
             <ul>
               <li>Online content of the Soft Matter Book <a href="https://softmatterbook.online/">softmatterbook.online</a></li>
               <li>Soft Matter Demos <a href="https://www.softmatterdemos.org">softmatterdemos.org</a></li>
-              <li>Explorable explanations of complex systems<a href="https://www.complexity-explorables.org/">complexity-explorables.org</a></li>
+              <li>Explorable explanations of complex systems <a href="https://www.complexity-explorables.org/">complexity-explorables.org</a></li>
               <li>An online book on neuronal dynamics <a href="https://neuronaldynamics.epfl.ch/">neuronaldynamics.epfl.ch</a></li>
               <li>Liquid-Vapour transition on a lattice <a href="https://vilas.us/simulations/liquidvapor/">vilas.us/simulations/liquidvapor</a></li>
               <li>Biham–Middleton–Levine traffic model <a href="https://github.com/MaciekBaron/BMLTrafficJS">github.com/MaciekBaron/BMLTrafficJS</a></li>				  

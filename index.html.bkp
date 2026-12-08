@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Flavio Giuliani's Web Page</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <!-- <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">-->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="assets/img/favicon/site.webmanifest">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- Further icons -->
+  <link href='https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <link href='https://cdn.boxicons.com/3.0.3/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+
+  <!-- =======================================================
+  * Template Name: iPortfolio - v3.7.0
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+
+  <!-- ======= Mobile nav toggle button ======= -->
+  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+
+  <!-- ======= Header ======= -->
+  <header id="header">
+    <div class="d-flex flex-column">
+
+      <div class="profile">
+        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
+        <h1 class="text-light"><a href="index.html">Flavio Giuliani</a></h1>
+        <div class="social-links mt-3 text-center">
+          <a href="https://linktr.ee/fgiuliani" class="linktree"><i class="bxl bx-linktree"></i></a>
+          <a href="./academic/index.html"><i class="bx bx-science"></i></a>
+          <!-- <a href="https://www.github.com/flagiu/" class="github"><i class="bx bxl-github"></i></a> -->
+          <!-- <a href="https://www.linkedin.com/in/flavio-giuliani-800843234" class="linkedin"><i class="bx bxl-linkedin"></i></a> -->
+        </div>
+      </div>
+
+      <nav id="navbar" class="nav-menu navbar">
+        <ul>
+          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
+<!--          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>About me</span></a></li> -->
+          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-pacman"></i> <span>Interactive simulations</span></a></li>
+          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+<!--          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li> -->
+        </ul>
+      </nav><!-- .nav-menu -->
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
+    <div class="hero-container" data-aos="fade-in">
+      <!-- <h1>Flavio Giuliani</h1>
+      <p>I'm a <span class="typed" data-typed-items=
+        "Nature lover, Curious, Physicist, Researcher, Climber"
+        ></span></p> -->
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= Facts Section =======
+    <section id="facts" class="facts">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Facts</h2>
+          <p>...</p>
+        </div>
+
+        <div class="row no-gutters">
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
+            <div class="count-box">
+              <i class="bi bi-emoji-smile"></i>
+              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Happy Clients</strong> consequuntur quae</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="count-box">
+              <i class="bi bi-journal-richtext"></i>
+              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="count-box">
+              <i class="bi bi-headset"></i>
+              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="count-box">
+              <i class="bi bi-people"></i>
+              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
+              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section> End Facts Section -->
+
+    <!-- ====== Skills Section ======= 
+    <section id="skills" class="skills section-bg">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Skills</h2>
+        </div>
+	<h3>Programming skills</h3>
+
+        <div class="row skills-content">
+
+	  <div class="col-lg-6" data-aos="fade-up">
+
+            <div class="progress">
+              <span class="skill">C/C++ <i class="val">high</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill">Python <i class="val">quite high</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+	    <div class="progress">
+              <span class="skill">LaTex <i class="val">quite high</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill">MATLAB <i class="val">quite high</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+	    
+
+          </div>
+
+	  <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+	    
+            <div class="progress">
+              <span class="skill">Unix/Bash <i class="val">sufficient</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+	    
+            <div class="progress">
+              <span class="skill">R <i class="val">sufficient</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill">HTML/CSS <i class="val">low</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill">JavaScript <i class="val">low</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section> End Skills Section -->
+
+    <!-- ======= Portfolio Section ======= -->
+    <section id="portfolio" class="portfolio section-bg">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Interactive simulations</h2>
+          <p>I enjoy creating simulations grounded in physics
+            and mathematics that can be explored interactively.
+            Visually appealing softwares are a playful tool for
+            curiosity-driven understanding of scientific topics.</p>
+          <p>Here you will find a personal collection of small creations.
+            Most of them run on the web browser, with no installation required.
+            Further ones are available at <a href="./codies/index.html">this link</a>.
+          </p>
+        </div>
+
+        <div class="row" data-aos="fade-up">
+          <div class="col-lg-12 d-flex justify-content-center">
+            <ul id="portfolio-flters">
+              <li data-filter="*" class="filter-active">All</li>
+              <li data-filter=".filter-webapp">Web Apps</li>
+              <li data-filter=".filter-ipynbinteract">Interactive Notebooks</li>
+              <!--<li data-filter=".filter-external">External links</li>-->
+            </ul>
+          </div>
+        </div>
+
+        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
+          
+          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>2D Ising ferromagnet</p>
+              <img src="assets/img/portfolio/ising2d.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/ising2d.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 1"><i class="bx bx-plus"></i></a>
+                <a href="webapps/ising2d/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>2D Potts model</p>
+              <img src="assets/img/portfolio/potts2d.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/potts2d.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 2"><i class="bx bx-plus"></i></a>
+                <a href="webapps/potts2d/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>Rock-Paper-Scissors reaction</p>
+              <img src="assets/img/portfolio/rps.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/rps.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 3"><i class="bx bx-plus"></i></a>
+                <a href="webapps/rockpaperscissors/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>2D Mandelbrot set</p>
+              <img src="assets/img/portfolio/mandelbrot.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/mandelbrot.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 4"><i class="bx bx-plus"></i></a>
+                <a href="webapps/mandelbrot/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
+            <div class="portfolio-wrap">
+	            <p>Barnsley Fern fractal pattern</p>
+              <img src="assets/img/portfolio/barnsley-fern.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/barnsley-fern.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 5"><i class="bx bx-plus"></i></a>
+                <a href="webapps/barnsley-fern/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
+            <div class="portfolio-wrap">
+	            <p>De Rham curves</p>
+              <img src="assets/img/portfolio/derham.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/derham.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 6"><i class="bx bx-plus"></i></a>
+                <a href="webapps/derham/derham.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-ipynbinteract">
+            <div class="portfolio-wrap">
+	            <p>Pythagoras Tree</p>
+              <img src="assets/img/portfolio/pythagoras-tree.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/pythagoras-tree.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 7"><i class="bx bx-plus"></i></a>
+                <a href="webapps/pythagoras-tree/pythagoras-tree.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+	        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>Molecular Dynamics</p>
+              <img src="assets/img/portfolio/md.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/md.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 8"><i class="bx bx-plus"></i></a>
+                <a href="webapps/md/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+              <p>Stochastic Harmonic Oscillator</p>
+              <img src="assets/img/portfolio/sho.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/sho.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 9"><i class="bx bx-plus"></i></a>
+                <a href="webapps/sho/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+              <p>Lattice Gas Cellular Automaton</p>
+              <img src="assets/img/portfolio/lgca.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/lgca.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 10"><i class="bx bx-plus"></i></a>
+                <a href="webapps/lgca/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>2D Random Ising</p>
+              <img src="assets/img/portfolio/ising2drandom.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/ising2drandom.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 11"><i class="bx bx-plus"></i></a>
+                <a href="webapps/ising2drandom/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
+            <div class="portfolio-wrap">
+	            <p>Why are there 12 notes?</p>
+              <img src="assets/img/portfolio/notes12.png" class="img-fluid" alt="">
+              <div class="portfolio-links">
+                <a href="assets/img/portfolio/notes12.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web app 12"><i class="bx bx-plus"></i></a>
+                <a href="webapps/notes12/index.html" title="More Details"><i class="bx bx-link"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- End row portfolio-container-->
+
+        <div class="content">
+          <p>
+            This is a non-exaustive list of online resources that I found useful and took inspiration from:<br/>
+            <ul>
+              <li>Online content of the Soft Matter Book <a href="https://softmatterbook.online/">softmatterbook.online</a></li>
+              <li>Soft Matter Demos <a href="https://www.softmatterdemos.org">softmatterdemos.org</a></li>
+              <li>Explorable explanations of complex systems <a href="https://www.complexity-explorables.org/">complexity-explorables.org</a></li>
+              <li>An online book on neuronal dynamics <a href="https://neuronaldynamics.epfl.ch/">neuronaldynamics.epfl.ch</a></li>
+              <li>Liquid-Vapour transition on a lattice <a href="https://vilas.us/simulations/liquidvapor/">vilas.us/simulations/liquidvapor</a></li>
+              <li>Biham–Middleton–Levine traffic model <a href="https://github.com/MaciekBaron/BMLTrafficJS">github.com/MaciekBaron/BMLTrafficJS</a></li>				  
+              <li>3Blue1Brown animated math <a href="https://www.3blue1brown.com/">3blue1brown.com</a></li>
+              <li>Ten Minutes Physics <a href="https://matthias-research.github.io/pages/">matthias-research.github.io/pages</a></li>
+              <li>Fisher-Yates shuffle <a href="https://bost.ocks.org/mike/shuffle/">bost.ocks.org/mike/shuffle</a></li>
+            </ul>
+          </p>
+        </div>
+      
+      </div><!-- End container -->
+
+    </section><!-- End Portfolio Section -->
+
+
+    <!-- ======= About Section ======= -->
+    <section id="about" class="about">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>About</h2>
+          <ul>
+            <li><i class="bx bx-science"></i> <a href="academic/index.html">My academic page</a>.</li>
+            <li><i class="bx bx-light-bulb"></i> As a member of the <a href="https://sites.google.com/view/eutopie">Eutopie</a> collective,
+              I co-organized a two-year series of panel+discussion open events in the university,
+              about societal issues involving science and about the human side of science.</li>
+            <li><i class="bx bx-globe-africa"></i> I co-founded the non-profit <a href="https://www.stormproject.org/">STORM Project ETS</a>
+              "STudy to transfORM" that promotes education in north-west Kenya.</li>
+            <li><i class="bx bx-intellect"></i><a href="petitions/index.html">Petitions</a> and initiatives that I supported and want to keep track of (non-exaustive).</li>            
+            <li><i class="bx bx-lock-open"></i> <a href="links/index.html">Links</a> about Open software, Open science and Open internet.</li>
+            <li><i class="bx bx-link"></i><a href="websites/index.html">A collection</a> of useful, funny or somewhat interesting websites.</li>
+          </ul>
+          <p>Credits: the animated birds background on top of this page is taken from <a href="www.vantajs.com">vantajs.com</a>.</p>
+        </div>
+
+        <!--
+        <div class="row">
+          <div class="col-lg-4" data-aos="fade-right">
+            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
+            <h3>Physics student &amp; volunteer.</h3>
+            <p class="fst-italic">
+              Lorem ipsum
+            </p>
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>???</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>???</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>???</span></li>
+                </ul>
+              </div>
+            </div>
+            <p>
+              Lorem ipsum
+            </p>
+          </div>
+        </div>
+        -->
+
+      </div>
+    </section> <!-- End About Section -->
+
+    <!-- ======= Contact Section ======= -->
+    <!--
+    <section id="contact" class="contact">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Contact</h2>
+        </div>
+
+        <div class="row" data-aos="fade-in">
+
+          <div class="col-lg-5 d-flex align-items-stretch">
+            <div class="info">
+              <div class="address">
+                <i class="bi bi-geo-alt"></i>
+                <h4>Location:</h4>
+                <p>Rome, Italy</p>
+              </div>
+          
+          <div class="email">
+            <i class="bi bi-envelope"></i>
+            <h4>Institutional Email:</h4>
+            <p>flavio.giuliani@uniroma1.it</p>
+          </div> 
+              <div class="phone">
+                <i class="bi bi-phone"></i>
+                <h4>Phone number:</h4>
+                <p>*</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    -->
+    <!-- End Contact Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright <strong><span>iPortfolio</span></strong>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+  </footer><!-- End  Footer -->
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/purecounter/purecounter.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <!-- <script src="assets/vendor/php-email-form/validate.js"></script> -->
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Animated background (https://www.vantajs.com) -->
+  <script src="assets/vendor/vanta/three.r134.min.js"></script>
+  <script src="assets/vendor/vanta/vanta.birds.min.js"></script>
+  <script>
+  VANTA.BIRDS({
+    el: "#hero",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+    minHeight: 200.00,
+    minWidth: 200.00,
+    scale: 1.00,
+    scaleMobile: 1.00,
+    backgroundColor: '#2c2f3f',
+    color1: '#ff0000',
+    color2: '#149ddd'
+  })
+  </script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
