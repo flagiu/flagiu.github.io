@@ -132,6 +132,7 @@
   /**
    * Porfolio isotope and filter
    */
+  /*
   window.addEventListener('load', () => {
     let portfolioContainer = select('.portfolio-container');
     if (portfolioContainer) {
@@ -141,7 +142,7 @@
 
       let portfolioFilters = select('#portfolio-flters li', true);
 
-      on('click', '#portfolio-flters li', function(e) {
+      on('click', '#portfolio-filters li', function(e) {
         e.preventDefault();
         portfolioFilters.forEach(function(el) {
           el.classList.remove('filter-active');
@@ -158,6 +159,7 @@
     }
 
   });
+  */
 
   /**
    * Animation on scroll
@@ -170,5 +172,27 @@
       mirror: false
     })
   });
+
+  /*
+   * Footer content for all pages
+  */
+  let footer = document.getElementById('footer');
+  footer.innerHTML = `
+  <footer id="footer">
+    <div class="container">
+      <div class="copyright">
+        &copy; Copyright Flavio Giuliani 2026 & Timothy Gebhard & iPortfolio
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
+        Modified from a combination of <a href="https://github.com/timothygebhard/minimal-academic-website">minimal-academic-website</a> by Timothy Gebhard
+        and the iPortfolio <a href="https://bootstrapmade.com/">BootstrapMade</a> design
+      </div>
+    </div>
+  </footer>
+  `;
 
 })()

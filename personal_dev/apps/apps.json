@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Ferromagnet",
+    "imgname": "../../assets/img/apps/ising2d.png",
+    "path": "js/ising2d/index.html",
+    "description": "Monte Carlo simulation of a 2D Ising ferromagnet with tunable parameters and real-time analysis.",
+    "tags": ["Physics", "Condensed Matter", "Phase Transition", "Monte Carlo", "JavaScript"]
+  },
+  {
+    "name": "Multi-ferromagnet",
+    "imgname": "../../assets/img/apps/potts2d.png",
+    "path": "js/potts2d/index.html",
+    "description": "Monte Carlo simulation of a 2D Potts ferromagnet with tunable parameters and real-time analysis.",
+    "tags": ["Physics", "Condensed Matter", "Phase Transition", "Monte Carlo", "JavaScript"]
+  },
+  {
+    "name": "Rock-Paper-Scissors reaction",
+    "imgname": "../../assets/img/apps/rps.png",
+    "path": "js/rockpaperscissors/index.html",
+    "description": "A 2D system of three reactants evolving through the Belousov-Zhabotinsky differential equations, with tunable parameters.",
+    "tags": ["Physics", "Chemistry", "Differential equations", "JavaScript"]
+  },
+  {
+    "name": "Mandelbrot set",
+    "imgname": "../../assets/img/apps/mandelbrot.png",
+    "path": "js/mandelbrot/index.html",
+    "description": "A representation of the Mandelbrot fractal set and similar sets, with tunable parameters.",
+    "tags": ["Fractal", "Complex numbers", "Discrete map", "JavaScript"]
+  },
+  {
+    "name": "Barnsley Fern",
+    "imgname": "../../assets/img/apps/barnsley-fern.png",
+    "path": "js/barnsley-fern/index.html",
+    "description": "A fern-like fractal set produced by iterating an affine transformation in the planes.",
+    "tags": ["Fractal", "Discrete map", "Interactive Jupyter Notebook"]
+  },
+  {
+    "name": "De Rham curves",
+    "imgname": "../../assets/img/apps/derham.png",
+    "path": "js/derham/derham.html",
+    "description": "A family of fractal sets produced by iterating affine transformations in the planes.",
+    "tags": ["Fractal", "Discrete map", "Interactive Jupyter Notebook"]
+  },
+  {
+    "name": "Pythagoras' tree",
+    "imgname": "../../assets/img/apps/pythagoras-tree.png",
+    "path": "js/pythagoras-tree/pythagoras-tree.html",
+    "description": "Merry Christmas from Pythagoras :)",
+    "tags": ["Fractal", "Geometry", "Jupyter Notebook"]
+  },
+  {
+    "name": "Molecular Dynamics",
+    "imgname": "../../assets/img/apps/md.png",
+    "path": "js/md/index.html",
+    "description": "Simulation of the dynamics of repelling particles in a plane, with real-time analysis.",
+    "tags": ["Physics", "Condensed Matter", "JavaScript"]
+  },
+  {
+    "name": "Stochastic Harmonic Oscillator",
+    "imgname": "../../assets/img/apps/sho.png",
+    "path": "js/sho/index.html",
+    "description": "Multiple independent brownian particles subject to a spring force, with real-time analysis.",
+    "tags": ["Physics", "Condensed Matter", "JavaScript"]
+  },
+  {
+    "name": "Lattice Gas Cellular Automaton",
+    "imgname": "../../assets/img/apps/lgca.png",
+    "path": "js/lgca/index.html",
+    "description": "A precursor of the lattice Boltzmann method for the simulation of gases and liquids, in a plane grid.",
+    "tags": ["Physics", "Condensed Matter", "JavaScript"]
+  },
+  {
+    "name": "Random Magnet",
+    "imgname": "../../assets/img/apps/ising2drandom.png",
+    "path": "js/ising2drandom/index.html",
+    "description": "Monte Carlo simulation of two copies of 2D Ising magnets with random interactions, with overlap analysis.",
+    "tags": ["Physics", "Condensed Matter", "Disordered system", "Monte Carlo", "JavaScript"]
+  },
+  {
+    "name": "Why 12 notes?",
+    "imgname": "../../assets/img/apps/notes12.png",
+    "path": "js/notes12/index.html",
+    "description": "Western music is based on a 12-notes scale. Is there a mathematical/physical reason?",
+    "tags": ["Music", "JavaScript"]
+  },
+  {
+    "name": "Network visualization",
+    "imgname": "js/vis-network/icon.png",
+    "path": "js/vis-network/index.html",
+    "description": "Simple test of the vis-network.min.js library.",
+    "tags": ["Network", "JavaScript"]
+  },
+  {
+    "name": "Chaos: Double pendulum",
+    "imgname": "pyodide/pendulums/icon.png",
+    "path": "pyodide/pendulums/index.html",
+    "description": "Nearly identical pendulums follow drastically different paths over time.",
+    "tags": ["Physics", "Chaos", "Pyodide"]
+  },
+  {
+    "name": "Lorenz attractor",
+    "imgname": "pyodide/lorenz/icon.png",
+    "path": "pyodide/lorenz/index.html",
+    "description": "A chaotic 3D system with a 2D butterfly-shaped attractor.",
+    "tags": ["Physics", "Chaos", "Differential equations", "Pyodide"]
+  },
+  {
+    "name": "Chaos: Logistic map",
+    "imgname": "pyodide/logisticMap/icon.png",
+    "path": "pyodide/logisticMap/index.html",
+    "description": "Full real-time analysis of this classic system.",
+    "tags": ["Physics", "Chaos", "Discrete map", "Pyodide"]
+  },
+  {
+    "name": "Aztec diamond tiling",
+    "imgname": "pyodide/aztec/icon.png",
+    "path": "pyodide/aztec/index.html",
+    "description": "Tiling these diamonds is not easy... but rewards with surprises.",
+    "tags": ["Optimization", "Phase Transition", "Pyodide"]
+  }
+]
