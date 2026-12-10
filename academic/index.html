@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
   <head>
@@ -17,7 +16,7 @@
     <link rel="manifest" href="../assets/img/favicon/site.webmanifest">
 
     <!-- Include style sheets -->
-    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
 
     <!-- Fonts from Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -39,6 +38,9 @@
       integrity="sha512-KlJCpRsLf+KKu2VQa5vmRuClRFjxc5lXO03ixZt82HZUk41+1I0bD8KBSA0fY290ayMfWYI9udIqeOWSu1/uZg=="
       crossorigin="anonymous"
     />
+
+    <!-- Vendor CSS Files -->
+    <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
   </head>
 
   <body>
@@ -49,60 +51,86 @@
       <i id="dark-icon" class="fa-solid fa-moon"></i>
     </button>
     
-    <section id="content">
-      <!-- Avatar image -->
-      <img src="../assets/img/profile-img.jpg" alt="Flavio Giuliani" class="avatar" />
+    <main>
+      <section id="content">
+        <!-- Avatar image -->
+        <img src="../assets/img/profile-img.jpg" alt="Flavio Giuliani" class="avatar" />
 
-      <!-- Text -->
-      <h1>Hi, I'm Flavio Giuliani!</h1>
-      <p>
-        I have a Ph.D. in Physics from Sapienza University, Rome, Italy.
-      </p>
-      <p>
-        My scientific interests are in the theory
-				of glass transition, and related statistical physics
-				problems in condensed matter.
-      </p>
-      <p>
-        Please feel free to get in touch!
-      </p>
+        <!-- Text -->
+        <h1>Hi, I'm Flavio Giuliani!</h1>
+        <p>
+          I have a Ph.D. in Physics from Sapienza University, Rome, Italy.
+        </p>
+        <p>
+          My scientific interests are in the theory
+          of glass transition, and related statistical physics
+          problems in condensed matter.
+        </p>
+        <p>
+          Please feel free to get in touch!
+        </p>
 
-      <!-- Icons -->
-      <ul class="link-icons">
-        <li>
-          <a href="https://phd.uniroma1.it/web/FLAVIO-GIULIANI_nT1815766_EN.aspx" title="Former Institutional website"><i class="fas fa-university"></i></a>
-        </li>
-        <!--<li>
-          <a href="mailto:" title="E-Mail"><i class="fas fa-envelope"></i></a>
-        </li>-->
-        <li>
-          <a href="https://www.linkedin.com/in/flavio-giuliani-800843234" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        </li>
-        <li>
-          <a href="https://scholar.google.com/citations?user=L2xcI_IAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-        </li>
-        <li>
-          <a href="https://orcid.org/0009-0003-1859-3182" title="ORCID"><i class="ai ai-orcid"></i></a>
-        </li>
-        <li>
-          <a href="https://www.researchgate.net/profile/Flavio-Giuliani" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
-        </li>
-        <li></li>
-        <li>
-          <a href="../resume/" title="Curriculum Vitae"><i class="ai ai-cv"></i></a>
-        </li>
-        <li></li>
-        <li>
-          <a href="https://github.com/flagiu" title="GitHub"><i class="fab fa-github"></i></a>
-        </li>
-        <li>
-          <a href="../index.html"><i class="fa-solid fa-globe"></i></a>
-        </li>
-      </ul>
+        <!-- Icons -->
+        <ul class="icons">
+          <li>
+            <a href="https://phd.uniroma1.it/web/FLAVIO-GIULIANI_nT1815766_EN.aspx" title="Institutional website">
+              <i class="fas fa-university"></i></a>
+          </li>
+          <!--<li>
+            <a href="mailto:" title="E-Mail"><i class="fas fa-envelope"></i></a>
+          </li>-->
+          <li>
+            <a href="https://www.linkedin.com/in/flavio-giuliani-800843234" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=L2xcI_IAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+          </li>
+          <li>
+            <a href="https://orcid.org/0009-0003-1859-3182" title="ORCID"><i class="ai ai-orcid"></i></a>
+          </li>
+          <li>
+            <a href="https://www.researchgate.net/profile/Flavio-Giuliani" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
+          </li>
+          <li></li>
+          <li>
+            <a href="../resume/" title="Curriculum Vitae"><i class="ai ai-cv"></i></a>
+          </li>
+          <li></li>
+          <li>
+            <a href="https://github.com/flagiu" title="GitHub"><i class="fab fa-github"></i></a>
+          </li>
+          <li>
+            <a href="../personal/index.html" title="Personal website"><i class="fa-solid fa-globe"></i></a>
+          </li>
+        </ul>
 
-    </section>
+      </section>
+    </main>
 
-    <script src="assets/theme-toggle.js"></script>
+    <footer id="footer">
+      <div class="container">
+        <div class="copyright">
+          &copy; Copyright Flavio Giuliani 2026 & <strong><span>Timothy Gebhard</span></strong> & <strong><span>iPortfolio</span></strong>
+        </div>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
+          Modified from a combination of <a href="https://github.com/timothygebhard/minimal-academic-website">minimal-academic-website</a> by Timothy Gebhard and a <a href="https://bootstrapmade.com/">BootstrapMade</a> design
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" class="back-to-top" title="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+    
+    <!-- Vendor JS Files -->
+    <script src="../assets/vendor/aos/aos.js"></script>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/theme-toggle.js"></script>    
   </body>
 
 </html>

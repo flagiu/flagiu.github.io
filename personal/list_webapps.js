@@ -23,7 +23,7 @@ async function loadData(json_filename) {
             '<p>Failed to load '+json_filename+
             '</br> If you are working locally, remember to'+
             '</br> run a server with: python3 -m http.server 8000'+
-            '</br> and visit: http://localhost:8000/path-to-.html</p>';
+            '</br> and visit: http://localhost:8000/</p>';
         console.error(error);
     }
 }
@@ -70,10 +70,12 @@ function renderItems() {
             <div class="portfolio-wrap">
 	          <h3>${escapeHtml(item.name)}</h3>
               <a href="./${escapeHtml(item.path)}" title="Open app">
-                <img src="${escapeHtml(item.imgname)}" class="img-fluid" style="width:100%; height:auto; vertical-align: middle;">
+                <img src="./${escapeHtml(item.imgname)}" class="img-fluid" style="width:100%; height:auto; vertical-align: middle;">
               </a>
               <div class="portfolio-links">
-                <a href="./${escapeHtml(item.imgname)}" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Open image"><i class="bxr2 bx-zoom-in"></i></a>
+                <a href="./${escapeHtml(item.imgname)}" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Open image">
+                  <i class="bxr2 bx-zoom-in"></i>
+                </a>
               </div>
             </div>
             <p>${escapeHtml(item.description)}</p>
@@ -90,9 +92,10 @@ function renderItems() {
 }
 
 function escapeHtml(text) {
-    const div = document.createElement('div');
-    div.textContent = text || '';
-    return div.innerHTML;
+    return text;
+    //const div = document.createElement('div');
+    //div.textContent = text || '';
+    //return div.innerHTML;
 }
 
 // Interaction with selections and buttons
