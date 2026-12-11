@@ -1,3 +1,4 @@
 # flagiu.github.io
 
-My websites.
+- My [academic webpage](academic/index.html)
+- My [personal website](personal/index.html)

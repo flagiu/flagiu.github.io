@@ -181,14 +181,14 @@
   <footer id="footer">
     <div class="container">
       <div class="copyright">
-        &copy; Copyright Flavio Giuliani 2026 & Timothy Gebhard & iPortfolio
+        &copy; Copyright Flavio Giuliani 2026
       </div>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
-        Modified from a combination of <a href="https://github.com/timothygebhard/minimal-academic-website">minimal-academic-website</a> by Timothy Gebhard
+        From a combination of <a href="https://github.com/timothygebhard/minimal-academic-website">minimal-academic-website</a> by Timothy Gebhard
         and the iPortfolio <a href="https://bootstrapmade.com/">BootstrapMade</a> design
       </div>
     </div>

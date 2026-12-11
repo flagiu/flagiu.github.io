@@ -1,16 +1,22 @@
 /*--------------------------------------------------------------
+# Fonts
+--------------------------------------------------------------*/
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('../fonts/source-sans-pro/SourceSansPro-Light.ttf');
+}
+
+/*--------------------------------------------------------------
 # General
 --------------------------------------------------------------*/
-
 :root {
   --bg-color: #FFF8E7; /* Cosmic Latte */ /* #dcdcd0; */
   --text-color: #1e1e1e;
   --card-color: #c5b796;
-  --text-color-hover: #596fde;
-  --text-link-color: #5891d7;
-  --text-link-color-hover: #596fde;
-  --icon-color: #000000;
-  --icon-color-hover: #596fde;
+  --text-link-color: #800080; /*#5891d7;*/
+  --text-link-color-hover: #400040;
+  --icon-color: #1e1e1e;
+  --icon-color-hover: #800080;
   --light-icon-display: block;
   --dark-icon-display: none;
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -19,12 +25,11 @@
 [data-theme="dark"] {
   --bg-color: #121212;
   --text-color: #FFF8E7;
-  --card-color: #413f39;
-  --text-color-hover: #EE0000;
-  --text-link-color: #cc0000;
-  --text-link-color-hover: #EE0000;
+  --card-color: #4e4426;
+  --text-link-color: #804080; /*#d32626;*/
+  --text-link-color-hover: #801580; /*#EE0000;*/
   --icon-color: #FFF8E7;
-  --icon-color-hover: #EE0000;
+  --icon-color-hover: #801580; /*#EE0000;*/
   --light-icon-display: none;
   --dark-icon-display: block;
 }
@@ -55,15 +60,22 @@ a:hover {
 --------------------------------------------------------------*/
 
 #theme-toggle {
-  background: var(--bg-color);
+  background: transparent;
   color: var(--icon-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  top: 15px;
+  right: 15px;
+  z-index: 996;
   padding: 8px 12px;
   cursor: pointer;
-  border: none; /* 1px solid var(--text-color);*/
-  border-radius: 6px;
-  position: fixed;
-  top: 20px;
-  right: 20px;
+  border: none;
 }
 
 #theme-toggle:hover {
@@ -72,10 +84,14 @@ a:hover {
 
 #light-icon {
   display: var(--light-icon-display);
+  line-height: 0;
+  margin: 0;
 }
 
 #dark-icon {
   display: var(--dark-icon-display);
+  line-height: 0;
+  margin: 0;
 }
 
 
@@ -166,6 +182,34 @@ a:hover {
 }
 
 /*--------------------------------------------------------------
+# Home button
+--------------------------------------------------------------*/
+.back-to-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  left: 15px;
+  top: 15px;
+  z-index: 996;
+  background-color: transparent;
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+.back-to-home i {
+  /*font-size: 28px;*/
+  color: var(--icon-color);
+  line-height: 0;
+  margin: 0;
+}
+.back-to-home i:hover {
+  color: var(--icon-color-hover);
+}
+
+
+/*--------------------------------------------------------------
 # Footer
 --------------------------------------------------------------*/
 #footer {
@@ -196,48 +240,21 @@ a:hover {
 /*------------------------------------------------------------
 # layout for personal/websites/index.html
 ------------------------------------------------------------*/
-.websites-filter {
-    margin-bottom: 25px;
-}
-
-.websites-select {
-    padding: 8px;
-    font-size: 16px;
-}
-
 .websites-item {
-    background: white;
-    border-radius: 8px;
-    padding: 15px;
-    margin-bottom: 15px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  background: var(--card-color);
+  width: fit-content;
+  min-width: 200px;
+  max-width: 400px;
+  border-radius: 8px;
+  padding: 5px;
+  margin: 5px;
+  /*box-shadow: 0 1px 4px rgba(0,0,0,0.1);*/
 }
 
 .websites-item h3 {
-    margin-top: 0;
+    border: 5px;
+    /*background-color: var(--bg-color);*/
 }
-
-.websites-tags {
-    margin-top: 10px;
-}
-
-.websites-tag {
-    display: inline-block;
-    background: #0078d7;
-    color: white;
-    padding: 4px 8px;
-    margin-right: 5px;
-    margin-bottom: 5px;
-    border-radius: 4px;
-    font-size: 12px;
-}
-
-.websites .websites-count {
-    color: #666;
-    margin-bottom: 15px;
-}
-
-
 
 /*------------------------------------------------------------
 # layout for personal/apps/index.html
@@ -261,21 +278,34 @@ a:hover {
   line-height: 1em;
 }
 
-.apps-filter {
-    margin-bottom: 25px;
+.apps-filter-container {
+  background-color: var(--card-color);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.apps-select {
-    padding: 8px;
-    font-size: 16px;
+.apps-filter {
+  padding: 10px;
+}
+
+.apps-count {
+    padding: 10px;
+}
+
+.apps-button {
+    padding: 10px;
 }
 
 .apps-container {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-evenly;
-  align-items: baseline;
+  justify-content: space-around;
+  align-items: flex-start;
   max-width: 1199px;
   height: fit-content;
 }
@@ -284,13 +314,22 @@ a:hover {
     background: var(--card-color);
     width: 250px;
     border-radius: 8px;
-    padding: 15px;
-    margin-bottom: 15px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    padding: 5px;
+    margin: 5px;
+    /*box-shadow: 0 1px 4px rgba(0,0,0,0.1);*/
 }
  
 .apps-item h3 {
     margin-top: 0;
+}
+
+.apps-item img {
+  width: 66%;
+  height: auto;
+  vertical-align: middle;
+}
+.apps-item img:hover {
+  filter: opacity(0.9) blur(1px);
 }
 
 .apps-tags {
@@ -310,7 +349,6 @@ a:hover {
 }
 
 .apps .apps-count {
-    color: #666;
     margin-bottom: 15px;
 }
 

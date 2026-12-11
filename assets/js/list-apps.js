@@ -1,4 +1,5 @@
 let allItems = [];
+let itemsClass = '';
 
 // Source - https://stackoverflow.com/a/12646864
 // Posted by Laurens Holst, modified by community. See post 'Timeline' for change history
@@ -11,10 +12,11 @@ function shuffleItemsAndRender() {
     renderItems();
 }
 
-async function loadData(json_filename) {
+async function loadData(json_filename, items_class) {
     try {
         const response = await fetch(json_filename);
         allItems = await response.json();
+        itemsClass = items_class;
 
         populateCategories();
         shuffleItemsAndRender();
@@ -57,24 +59,27 @@ function renderItems() {
         return (item.tags || []).includes(selectedCategory);
     });
 
-    document.getElementById('itemCount').textContent =
-        `${filteredItems.length} item(s) found`;
-
-    if (filteredItems.length === 0) {
+    if(filteredItems.length==0) {
         container.innerHTML = '<p>No items found.</p>';
         return;
+    } else if(filteredItems.length==1) {
+        document.getElementById('itemCount').textContent = `1 item found`;
+    } else {
+        document.getElementById('itemCount')
+        .textContent = `${filteredItems.length} items found`;
     }
+    
 
     container.innerHTML = filteredItems.map(item => `
-        <div class="col-lg-4 col-md-6 apps-item">
+        <div class="${itemsClass}-item">
             <h3>${escapeHtml(item.name)}</h3>
-            <a href="./${escapeHtml(item.path)}" title="Open app">
-            <img src="./${escapeHtml(item.imgname)}" class="img-fluid" style="width:100%; height:auto; vertical-align: middle;">
+            <a href="./${escapeHtml(item.path)}" title="Open ${itemsClass}">
+            <img src="./${escapeHtml(item.imgname)}" >
             </a>
             <p>${escapeHtml(item.description)}</p>
-            <div class="apps-tags">
+            <div class="${itemsClass}-tags">
                 ${(item.tags || []).map(tag => `
-                    <span class="apps-tag">
+                    <span class="${itemsClass}-tag">
                         ${escapeHtml(tag)}
                     </span>
                 `).join('')}
