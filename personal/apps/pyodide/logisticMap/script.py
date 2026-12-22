@@ -119,8 +119,9 @@ class LogisticMap:
         lyexp = np.mean(np.log(np.abs(self.J(ts,ys))), axis=-1)
         return lyexp # shape: (samples,)
     
-    def run(self, lam, n, x0, diff, dt_eval, T):
+    def run(self, lam, n, x0, diff, T):
         self.set_initial_condition(lam, n, x0, diff)
+        dt_eval = 1; # must check for bugs when this is >1
         self.integrate(dt_eval, T)
         ys, ymaps = self.get_trajectory_unfolded()
         orbits = self.isolate_orbits_amongsamples()

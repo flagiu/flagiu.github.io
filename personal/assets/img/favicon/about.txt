@@ -1,6 +1,0 @@
-This favicon was generated using the following font:
-
-- Font Title: Libre Franklin
-- Font Author: undefined
-- Font Source: https://fonts.gstatic.com/s/librefranklin/v20/jizMREVItHgc8qDIbSTKq4XkRiUawTk7f45UM9y05ob8Q9DMTedX1sGE.ttf
-- Font License: undefined)
