@@ -5,8 +5,8 @@
   --chart-bg: var(--bg-color);
   --chart-text: var(--text-color);
   --chart-grid: #e5e5e5;
-  --chart-primary: var(--text-link-color);
-  --chart-secondary: var(--card-color);
+  --chart-primary: var(--primary-color);
+  --chart-secondary: var(--primary-color-dark);
   --chart-c0: #1f77b4;
   --chart-c1: #ff7f0e;
   --chart-c2: #2ca02c;
@@ -21,6 +21,7 @@
 
 [data-theme="dark"] {
   --chart-grid: #939393;
+  --chart-secondary: var(--primary-color-light);
 }
 
 /*-------------------------------------------------
@@ -65,7 +66,7 @@ div.plot-container {
   max-width: 1199px; /*max-content;*/
   /*border-color: var(--text-color);*/
   border-radius: 8px;
-  outline: 1px solid var(--card-color);
+  outline: 2px solid var(--card-color);
   outline-offset: 3px;
   margin: 10px;
 }
@@ -117,7 +118,7 @@ button {
 /*-------------------------------------------------
 # Button styling
 -------------------------------------------------*/
-/* IBM Plex Sans is a web font: the <link> in the HTML tab loads it from Google Fonts */
+/*
 .button {
   display: inline-flex;
   align-items: center;
@@ -125,9 +126,6 @@ button {
   height: 36px;
   padding: 12px 12px;
   margin: 4px;
-  font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
   line-height: 1;
   text-decoration: none;
   background: var(--text-link-color);
@@ -151,7 +149,7 @@ button {
 .button:active {
   transform: scale(0.96);
 }
-
+*/
 
 /*-------------------------------------------------
 # Input number styling
@@ -185,7 +183,7 @@ button {
   /*box-shadow: inset 1px 1px 3px var(--text-link-color); /* #cccccc;*/
   color: var(--text-color);
   border-radius: 5px;
-  border-color: var(--text-color);
+  border-color: var(--card-color);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
 }
@@ -241,8 +239,8 @@ textarea {
 .range::-webkit-slider-runnable-track {
   box-sizing: border-box;
   height: 8px;
-  background: linear-gradient(to right, var(--text-link-color) calc(12px + (100% - 24px) * var(--range-progress, 0)), var(--text-color) 0);
-  border: 0;
+  background: linear-gradient(to right, var(--card-color) calc(12px + (100% - 24px) * var(--range-progress, 0)), var(--bg-color) 0);
+  border: 2px solid var(--card-color);
   border-radius: 10px;
 }
 
@@ -252,16 +250,16 @@ textarea {
   box-sizing: border-box;
   width: 12px;
   height: 24px;
-  margin-top: -8px; /* centres the thumb on the track */
-  background: var(--text-link-color);
-  border: 2px solid var(--text-color);
+  margin-top: -10px; /* centres the thumb on the track */
+  background: var(--card-color);
+  border: 2px solid var(--over-card-color);
   border-radius: 50%;
   box-shadow: 0 4px 8px var(--bg-color);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .range:focus-visible::-webkit-slider-thumb {
-  box-shadow: 0 4px 8px var(--bg-color), 0 0 0 3px var(--text-link-color);
+  box-shadow: 0 4px 8px var(--text-color), 0 0 0 3px var(--card-color);
 }
 
 .range:active::-webkit-slider-thumb {
@@ -272,15 +270,15 @@ textarea {
 .range::-moz-range-track {
   box-sizing: border-box;
   height: 8px;
-  background: var(--text-color);
-  border: 0;
+  background: var(--bg-color);
+  border: 2px solid var(--card-color);
   border-radius: 10px;
 }
 
 /* Firefox fills the track itself, no script needed */
 .range::-moz-range-progress {
   height: 8px;
-  background: var(--text-link-color);
+  background: var(--card-color);
   border-radius: 10px;
 }
 
@@ -288,15 +286,15 @@ textarea {
   box-sizing: border-box;
   width: 12px;
   height: 24px;
-  background: var(--text-link-color);
-  border: 2px solid var(--text-color);
+  background: var(--card-color);
+  border: 2px solid var(--over-card-color);
   border-radius: 50%;
   box-shadow: 0 4px 8px var(--bg-color);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .range:focus-visible::-moz-range-thumb {
-  box-shadow: 0 4px 8px var(--bg-color), 0 0 0 3px var(--text-link-color-hover);
+  box-shadow: 0 4px 8px var(--text-color), 0 0 0 3px var(--card-color);
 }
 
 .range:active::-moz-range-thumb {

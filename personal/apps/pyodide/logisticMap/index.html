@@ -54,6 +54,55 @@
             <section class="form-and-plot">
                 <form id="dataForm" class="form">
                     <fieldset class="fieldset">
+                        <legend>Parameters</legend>
+                        <div class="range-field">
+                            <div class="range-head">
+                                <label for="lamInput">\(\, \lambda \)</label>
+                                <output id="lamLabel" for="lamInput">1</output>
+                            </div>
+                            <input
+                                type="range"
+                                class="range"
+                                id="lamInput"
+                                name="lambda"
+                                value="1.0"
+                                min="0.5"
+                                max="4.0"
+                                step="0.001"
+                                inputmode="decimal"
+                            />
+                        </div>
+                        <div class="number-field">
+                            <label for="nscanInput" class="number-head">
+                                "Scan" over n. points</label>
+                            <input
+                                type="number"
+                                class="number-input"
+                                id="nscanInput"
+                                name="nscan"
+                                value="400"
+                                min="1"
+                                step="1"
+                                inputmode="decimal"
+                            />
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset class="fieldset">
+                        <legend>Buttons</legend>
+                        <!-- <div style="display: flex; flex-direction: row; align-content: flex-start; align-items: flex-start;"> --> <!-- class="col-span-2 flex justify-start gap-5"> -->
+                        <button class="button" type="submit" id="calculateButton">Calculate</button>
+                        <button class="button" type="button" id="resetButton">Reset</button>
+                        <button class="button" type="button" id="scanButton">Scan</button>
+                        <button class="button" type="button" id="advancedButton">Show/Hide advanced</button>
+
+                        <div id="loader" class="loader-container flex">
+                            <div id="loaderSpinner" class="loader"></div>
+                            <p id="loaderText"></p>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="fieldset hide" id="advancedSettings">
                         <legend>Settings</legend>
                         <div class="number-field">
                             <label for="nInput" class="number-head">
@@ -112,54 +161,6 @@
                             />
                         </div>
                     </fieldset>
-
-                    <fieldset class="fieldset">
-                        <legend>Parameters</legend>
-                        <div class="range-field">
-                            <div class="range-head">
-                                <label for="lamInput">\(\, \lambda \)</label>
-                                <output id="lamLabel" for="lamInput">1</output>
-                            </div>
-                            <input
-                                type="range"
-                                class="range"
-                                id="lamInput"
-                                name="lambda"
-                                value="1"
-                                min="0"
-                                max="4"
-                                step="0.001"
-                                inputmode="decimal"
-                            />
-                        </div>
-                        <div class="number-field">
-                            <label for="nscanInput" class="number-head">
-                                "Scan" over n. points</label>
-                            <input
-                                type="number"
-                                class="number-input"
-                                id="nscanInput"
-                                name="nscan"
-                                value="500"
-                                min="1"
-                                step="1"
-                                inputmode="decimal"
-                            />
-                        </div>
-                    </fieldset>
-                    
-                    <fieldset class="fieldset">
-                        <legend>Buttons</legend>
-                        <!-- <div style="display: flex; flex-direction: row; align-content: flex-start; align-items: flex-start;"> --> <!-- class="col-span-2 flex justify-start gap-5"> -->
-                        <button class="button" type="submit" id="calculateButton">Calculate</button>
-                        <button class="button" type="button" id="resetButton">Reset</button>
-                        <button class="button" type="button" id="scanButton">Scan</button>
-
-                        <div id="loader" class="loader-container flex">
-                            <div id="loaderSpinner" class="loader"></div>
-                            <p id="loaderText"></p>
-                        </div>
-                    </fieldset>
                 </form>
                 <div class="plots">
                     <div id="plotTime" class="plot-container"></div>
@@ -170,7 +171,7 @@
             </section>
             <section class="section">
                 <div class="content">
-                    <h3>For the curious readers</h3>
+                    <h2>Details</h2>
                     <p>
                         Deterministic chaos happens when, although starting from similar initial conditions
                         (\(<0.1 \%\) in this example's default settings),
@@ -182,6 +183,13 @@
                         in the stable attractors \(x^*\) of the system,
                         giving rise to a fractal shape in the bifurcation plot.<br/>
                         Press "Scan" to see this phenomenon with your eyes.
+                    </p>
+                    <h3>Methods</h3>
+                    <p>
+                        The Lyapunov exponent of a discrete map \( x_{t+1} = f(x_t) \) is computed as <br/>\(
+                            \Lambda = \lim_{t\to\infty} \frac{1}{t} \sum_{i=1}^{t} \ln|f'(x_i)|
+                        \), <br/>
+                        where \( f' \) is the derivative of \( f \). Here, we truncate the sum to the simulated time.
                     </p>
                 </div>
             </section>

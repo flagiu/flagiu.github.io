@@ -4,7 +4,7 @@
 * Author: BootstrapMade.com
 * License: https://bootstrapmade.com/license/
 * 
-* Modified by Flavio Giuliani
+* Modified by Flavio Giuliani, 2026
 */
 (function() {
   "use strict";
@@ -101,7 +101,7 @@
   })
 
   /**
-   * Scroll with ofset on links with a class name .scrollto
+   * Scroll with offset on links with a class name .scrollto
    */
   on('click', '.scrollto', function(e) {
     if (select(this.hash)) {
@@ -181,7 +181,7 @@
   <footer id="footer">
     <div class="container">
       <div class="copyright">
-        &copy; Copyright Flavio Giuliani 2026
+        &copy; Copyright Flavio Giuliani 2027
       </div>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
@@ -194,5 +194,13 @@
     </div>
   </footer>
   `;
+
+  const toggleHideClass = (elm, hideClass='hide') => {
+    if(elm.classList.contains(hideClass)){
+        elm.classList.remove(hideClass);
+    } else {
+        elm.classList.add(hideClass);
+    }
+  }
 
 })()

@@ -3,6 +3,8 @@ async function main() {
     const calculateButton = document.getElementById("calculateButton");
     const resetButton = document.getElementById("resetButton");
     const scanButton = document.getElementById("scanButton");
+    const advancedButton = document.getElementById("advancedButton");
+    const advancedSettings = document.getElementById("advancedSettings");
 
     requiredPythonPakgs = ["numpy", "scipy"];
     // input of simulation, as global variables
@@ -272,14 +274,26 @@ async function main() {
         window.location.reload();
     });
 
+    advancedButton.addEventListener("click", () => {
+        console.log('AAAA');
+        if(advancedSettings.classList.contains('hide')){
+            advancedSettings.classList.remove('hide');
+            console.log('removing HIDE');
+        } else {
+            advancedSettings.classList.add('hide');
+            console.log('adding HIDE');
+        }
+    });
+
     // Scan all possible values of the main parameter
     scanButton.addEventListener("click", async () => {
         slider = document.getElementById("lamInput");
-        const dx = (slider.max - slider.min)/nscan;
-        for(let i=0;i<=nscan;i++) {
-            slider.value = slider.min + i*dx;
+        const xmin = +(slider.min); // convert to float with +(str), for safety!
+        const dx = (+(slider.max) - xmin)/+(nscan);
+        for(let iscan=0;iscan<=nscan;iscan++) {
+            slider.value = xmin + iscan*dx;
+            //console.log(iscan,slider.min,slider.max,dx,slider.value);
             slider.dispatchEvent(new Event('input', { bubbles: true }));
-            //console.log(i,dx,slider.value);
             calculateButton.click();
             await new Promise(r => requestAnimationFrame(() => setTimeout(r, 0)));
         }
