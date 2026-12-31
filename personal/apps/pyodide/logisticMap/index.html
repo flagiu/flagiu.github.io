@@ -6,10 +6,10 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
         <!-- Define title -->
-        <title>Physics simulations</title>
+        <title>Science apps</title>
 
         <!-- Include favicon -->
-        <link rel="apple-touch-icon" sizes="180x180" href="../../../../../../../assets/img/favicon/apple-touch-icon.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="../../../../assets/img/favicon/apple-touch-icon.png">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../../assets/img/favicon/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="../../../../assets/img/favicon/favicon-16x16.png">
         <link rel="manifest" href="../../../../assets/img/favicon/site.webmanifest">
@@ -94,11 +94,11 @@
                         <button class="button" type="submit" id="calculateButton">Calculate</button>
                         <button class="button" type="button" id="resetButton">Reset</button>
                         <button class="button" type="button" id="scanButton">Scan</button>
-                        <button class="button" type="button" id="advancedButton">Show/Hide advanced</button>
+                        <button class="button" type="button" id="advancedButton">Advanced settings</button>
 
-                        <div id="loader" class="loader-container flex">
+                        <div id="loader">
+                            <p id="loaderText" class="loader-text"></p>
                             <div id="loaderSpinner" class="loader"></div>
-                            <p id="loaderText"></p>
                         </div>
                     </fieldset>
 
@@ -187,9 +187,9 @@
                     <h3>Methods</h3>
                     <p>
                         The Lyapunov exponent of a discrete map \( x_{t+1} = f(x_t) \) is computed as <br/>\(
-                            \Lambda = \lim_{t\to\infty} \frac{1}{t} \sum_{i=1}^{t} \ln|f'(x_i)|
+                            \Lambda = \frac{1}{t} \sum_{i=1}^{t} \ln|f'(x_i)|
                         \), <br/>
-                        where \( f' \) is the derivative of \( f \). Here, we truncate the sum to the simulated time.
+                        for large simulation time \( t \), where \( f' \) is the derivative of \( f \).
                     </p>
                 </div>
             </section>

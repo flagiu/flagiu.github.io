@@ -302,6 +302,10 @@ textarea {
 }
 /*---------------------------------------------------*/
 
+.loader-text {
+  display: inline-flex;
+}
+
 .loader {
     content: "";
     visibility: visible;
@@ -310,7 +314,7 @@ textarea {
     width: 20px;
     height: 20px;
     margin: 0 10px -6px 1px;
-    border: 2px solid var(--text-link-color); /* #149ddd;*/
+    border: 2px solid var(--primary-color); /* #149ddd;*/
     border-top-color: var(--text-color); /* #fff;*/
     animation: spin 1s linear infinite;
 }

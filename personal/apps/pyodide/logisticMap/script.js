@@ -275,13 +275,10 @@ async function main() {
     });
 
     advancedButton.addEventListener("click", () => {
-        console.log('AAAA');
         if(advancedSettings.classList.contains('hide')){
             advancedSettings.classList.remove('hide');
-            console.log('removing HIDE');
         } else {
             advancedSettings.classList.add('hide');
-            console.log('adding HIDE');
         }
     });
 
